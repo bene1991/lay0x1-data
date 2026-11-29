@@ -231,9 +231,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "3x3",
+      "pnl": 68.31,
       "resistance_index": 0.0,
       "recommended_odd": 18.55,
       "league_avg_goals": 0.0,
@@ -477,9 +477,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "0x0",
+      "pnl": 83.04,
       "resistance_index": 0.0,
       "recommended_odd": 13.67,
       "league_avg_goals": 0.0,
@@ -628,9 +628,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "1x1",
+      "pnl": 65.86,
       "resistance_index": 0.0,
       "recommended_odd": 18.64,
       "league_avg_goals": 0.0,
@@ -959,9 +959,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "3x0",
+      "pnl": 71.86,
       "resistance_index": 0.0,
       "recommended_odd": 12.52,
       "league_avg_goals": 0.0,
@@ -1288,9 +1288,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "1x1",
+      "pnl": 83.04,
       "resistance_index": 0.0,
       "recommended_odd": 22.62,
       "league_avg_goals": 0.0,
@@ -1644,9 +1644,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "0x1",
+      "pnl": 77.64,
       "resistance_index": 0.0,
       "recommended_odd": 10.76,
       "league_avg_goals": 0.0,
@@ -1805,9 +1805,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "0x1",
+      "pnl": 64.75,
       "resistance_index": 0.0,
       "recommended_odd": 15.3,
       "league_avg_goals": 0.0,
@@ -2081,9 +2081,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "0x1",
+      "pnl": 65.32,
       "resistance_index": 0.0,
       "recommended_odd": 14.36,
       "league_avg_goals": 0.0,
@@ -2701,9 +2701,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "1x1",
+      "pnl": 64.75,
       "resistance_index": 0.0,
       "recommended_odd": 15.21,
       "league_avg_goals": 0.0,
@@ -3038,7 +3038,7 @@
       "risk_note": "Lembre-se: Ganhamos se o favorito marcar ou se o jogo empatar/zebra não fizer 0x1. Variante A/B: faixa de odd e score abertos pra mais volume.",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "anulado",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -3062,9 +3062,178 @@
           "ajustada": false,
           "ts": "2026-11-29T03:44:17.462138+00:00"
         },
-        "vigia": "acompanhando",
-        "erro": null
-      }
+        "vigia": "gol",
+        "erro": null,
+        "linha": [
+          {
+            "min": 1,
+            "odd": 29.63,
+            "ts": "2026-11-29T18:19:05.520936+00:00"
+          },
+          {
+            "min": 2,
+            "odd": 27.03,
+            "ts": "2026-11-29T18:20:13.944705+00:00"
+          },
+          {
+            "min": 3,
+            "odd": 35.4,
+            "ts": "2026-11-29T18:20:47.757434+00:00"
+          },
+          {
+            "min": 4,
+            "odd": 32.79,
+            "ts": "2026-11-29T18:21:55.913462+00:00"
+          },
+          {
+            "min": 5,
+            "odd": 38.83,
+            "ts": "2026-11-29T18:23:04.071481+00:00"
+          },
+          {
+            "min": 6,
+            "odd": 40.4,
+            "ts": "2026-11-29T18:24:12.489900+00:00"
+          },
+          {
+            "min": 7,
+            "odd": 40.4,
+            "ts": "2026-11-29T18:24:46.833266+00:00"
+          },
+          {
+            "min": 8,
+            "odd": 39.6,
+            "ts": "2026-11-29T18:25:54.770126+00:00"
+          },
+          {
+            "min": 9,
+            "odd": 40.0,
+            "ts": "2026-11-29T18:27:02.974752+00:00"
+          },
+          {
+            "min": 10,
+            "odd": 41.24,
+            "ts": "2026-11-29T18:27:36.815529+00:00"
+          },
+          {
+            "min": 11,
+            "odd": 40.82,
+            "ts": "2026-11-29T18:29:18.938016+00:00"
+          },
+          {
+            "min": 12,
+            "odd": 40.82,
+            "ts": "2026-11-29T18:29:53.016197+00:00"
+          },
+          {
+            "min": 13,
+            "odd": 37.74,
+            "ts": "2026-11-29T18:31:00.933196+00:00"
+          },
+          {
+            "min": 14,
+            "odd": 38.83,
+            "ts": "2026-11-29T18:32:08.870299+00:00"
+          },
+          {
+            "min": 15,
+            "odd": 37.74,
+            "ts": "2026-11-29T18:32:42.884556+00:00"
+          },
+          {
+            "min": 16,
+            "odd": 36.36,
+            "ts": "2026-11-29T18:33:50.783670+00:00"
+          },
+          {
+            "min": 17,
+            "odd": 36.04,
+            "ts": "2026-11-29T18:34:59.199151+00:00"
+          },
+          {
+            "min": 18,
+            "odd": 34.19,
+            "ts": "2026-11-29T18:36:07.595033+00:00"
+          },
+          {
+            "min": 19,
+            "odd": 36.04,
+            "ts": "2026-11-29T18:36:41.671234+00:00"
+          },
+          {
+            "min": 20,
+            "odd": 36.04,
+            "ts": "2026-11-29T18:37:49.903021+00:00"
+          },
+          {
+            "min": 21,
+            "odd": 32.26,
+            "ts": "2026-11-29T18:38:58.277593+00:00"
+          },
+          {
+            "min": 22,
+            "odd": 30.53,
+            "ts": "2026-11-29T18:40:06.474875+00:00"
+          },
+          {
+            "min": 23,
+            "odd": 27.21,
+            "ts": "2026-11-29T18:41:14.590989+00:00"
+          },
+          {
+            "min": 24,
+            "odd": 22.99,
+            "ts": "2026-11-29T18:41:48.749753+00:00"
+          },
+          {
+            "min": 25,
+            "odd": 20.83,
+            "ts": "2026-11-29T18:42:56.827432+00:00"
+          },
+          {
+            "min": 26,
+            "odd": 20.83,
+            "ts": "2026-11-29T18:44:04.980341+00:00"
+          },
+          {
+            "min": 27,
+            "odd": 20.73,
+            "ts": "2026-11-29T18:44:39.055925+00:00"
+          },
+          {
+            "min": 28,
+            "odd": 20.3,
+            "ts": "2026-11-29T18:46:20.917566+00:00"
+          },
+          {
+            "min": 29,
+            "odd": 20.3,
+            "ts": "2026-11-29T18:46:55.129793+00:00"
+          },
+          {
+            "min": 30,
+            "odd": 20.62,
+            "ts": "2026-11-29T18:48:03.003610+00:00"
+          },
+          {
+            "min": 31,
+            "odd": 20.62,
+            "ts": "2026-11-29T18:48:37.347379+00:00"
+          }
+        ],
+        "ao_vivo": {
+          "odd": 20.62,
+          "ts": "2026-11-29T18:48:37.347379+00:00",
+          "min": 31,
+          "ajustada": true,
+          "stake_topo": 0.0
+        },
+        "fim": {
+          "placar": "1-0",
+          "min": 31
+        }
+      },
+      "reject_reason": "Saiu gol (1-0 aos 31') antes da odd bater 16"
     },
     {
       "fixture_id": 1601623,
@@ -3187,8 +3356,34 @@
           "ajustada": false,
           "ts": "2026-11-29T03:44:17.811447+00:00"
         },
-        "vigia": "acompanhando",
-        "erro": null
+        "vigia": "bateu",
+        "erro": null,
+        "linha": [
+          {
+            "min": 1,
+            "odd": 6.06,
+            "ts": "2026-11-29T18:34:25.154049+00:00"
+          },
+          {
+            "min": 2,
+            "odd": 9.09,
+            "ts": "2026-11-29T18:35:33.447533+00:00"
+          }
+        ],
+        "ao_vivo": {
+          "odd": 9.09,
+          "ts": "2026-11-29T18:35:33.447533+00:00",
+          "min": 2,
+          "ajustada": true,
+          "stake_topo": 0.25
+        },
+        "bateu": {
+          "odd": 9.09,
+          "ts": "2026-11-29T18:35:33.447533+00:00",
+          "min": 2,
+          "ajustada": true,
+          "stake_topo": 0.25
+        }
       }
     },
     {
@@ -3288,7 +3483,7 @@
       "risk_note": "Lembre-se: Ganhamos se o favorito marcar ou se o jogo empatar/zebra não fizer 1x0. Variante A/B: faixa de odd e score abertos pra mais volume.",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "operation",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -3312,9 +3507,35 @@
           "ajustada": false,
           "ts": "2026-11-29T03:44:17.814203+00:00"
         },
-        "vigia": "acompanhando",
-        "erro": null
-      }
+        "vigia": "bateu",
+        "erro": null,
+        "linha": [
+          {
+            "min": 1,
+            "odd": 13.79,
+            "ts": "2026-11-29T19:02:55.867978+00:00"
+          }
+        ],
+        "ao_vivo": {
+          "odd": 13.79,
+          "ts": "2026-11-29T19:02:55.867978+00:00",
+          "min": 1,
+          "ajustada": true,
+          "stake_topo": 0.04
+        },
+        "bateu": {
+          "odd": 13.79,
+          "ts": "2026-11-29T19:02:55.867978+00:00",
+          "min": 1,
+          "ajustada": true,
+          "stake_topo": 0.04
+        }
+      },
+      "manual_odd": 13.79,
+      "lay_stake": 78.19,
+      "lay_profit_green": 74.67,
+      "lay_loss_red": -1000.0,
+      "ev_pct": -17.08
     },
     {
       "fixture_id": 1632068,
