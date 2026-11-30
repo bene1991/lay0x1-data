@@ -3336,9 +3336,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "red",
+      "final_score": "1x0",
+      "pnl": -1000.0,
       "resistance_index": 0.0,
       "recommended_odd": 11.32,
       "league_avg_goals": 0.0,
@@ -3492,9 +3492,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "2x2",
+      "pnl": 74.67,
       "resistance_index": 0.0,
       "recommended_odd": 12.96,
       "league_avg_goals": 0.0,
@@ -3642,7 +3642,7 @@
       "risk_note": "Lembre-se: Ganhamos se o favorito marcar ou se o jogo empatar/zebra não fizer 0x1. Variante A/B: faixa de odd e score abertos pra mais volume.",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "anulado",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -3666,9 +3666,108 @@
           "ajustada": true,
           "ts": "2026-11-29T03:44:20.431875+00:00"
         },
-        "vigia": "acompanhando",
-        "erro": null
-      }
+        "vigia": "gol",
+        "erro": null,
+        "linha": [
+          {
+            "min": 1,
+            "odd": 22.22,
+            "ts": "2026-11-29T20:31:11.417207+00:00"
+          },
+          {
+            "min": 2,
+            "odd": 22.22,
+            "ts": "2026-11-29T20:32:53.889044+00:00"
+          },
+          {
+            "min": 3,
+            "odd": 22.22,
+            "ts": "2026-11-29T20:33:28.193003+00:00"
+          },
+          {
+            "min": 4,
+            "odd": 22.22,
+            "ts": "2026-11-29T20:34:36.192215+00:00"
+          },
+          {
+            "min": 5,
+            "odd": 22.22,
+            "ts": "2026-11-29T20:35:10.204623+00:00"
+          },
+          {
+            "min": 6,
+            "odd": 22.22,
+            "ts": "2026-11-29T20:36:18.886142+00:00"
+          },
+          {
+            "min": 7,
+            "odd": 22.22,
+            "ts": "2026-11-29T20:37:27.043674+00:00"
+          },
+          {
+            "min": 8,
+            "odd": 22.22,
+            "ts": "2026-11-29T20:38:35.303947+00:00"
+          },
+          {
+            "min": 9,
+            "odd": 22.22,
+            "ts": "2026-11-29T20:39:43.436119+00:00"
+          },
+          {
+            "min": 10,
+            "odd": 22.22,
+            "ts": "2026-11-29T20:40:17.700385+00:00"
+          },
+          {
+            "min": 11,
+            "odd": 22.22,
+            "ts": "2026-11-29T20:41:26.120283+00:00"
+          },
+          {
+            "min": 12,
+            "odd": 22.22,
+            "ts": "2026-11-29T20:42:34.553635+00:00"
+          },
+          {
+            "min": 13,
+            "odd": 22.22,
+            "ts": "2026-11-29T20:43:42.435217+00:00"
+          },
+          {
+            "min": 14,
+            "odd": 22.22,
+            "ts": "2026-11-29T20:44:16.513963+00:00"
+          },
+          {
+            "min": 15,
+            "odd": 18.18,
+            "ts": "2026-11-29T20:45:58.891780+00:00"
+          },
+          {
+            "min": 16,
+            "odd": 18.18,
+            "ts": "2026-11-29T20:46:32.840338+00:00"
+          },
+          {
+            "min": 17,
+            "odd": 20.0,
+            "ts": "2026-11-29T20:47:06.907028+00:00"
+          }
+        ],
+        "ao_vivo": {
+          "odd": 20.0,
+          "ts": "2026-11-29T20:47:06.907028+00:00",
+          "min": 17,
+          "ajustada": true,
+          "stake_topo": 0.0
+        },
+        "fim": {
+          "placar": "0-1",
+          "min": 17
+        }
+      },
+      "reject_reason": "Saiu gol (0-1 aos 17') antes da odd bater 16"
     },
     {
       "fixture_id": 1632069,
@@ -3767,7 +3866,7 @@
       "risk_note": "Lembre-se: Ganhamos se o favorito marcar ou se o jogo empatar/zebra não fizer 0x1. Variante A/B: faixa de odd e score abertos pra mais volume.",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "anulado",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -3791,9 +3890,28 @@
           "ajustada": true,
           "ts": "2026-11-29T03:44:22.055269+00:00"
         },
-        "vigia": "acompanhando",
-        "erro": null
-      }
+        "vigia": "gol",
+        "erro": null,
+        "linha": [
+          {
+            "min": 1,
+            "odd": 25.32,
+            "ts": "2026-11-29T23:04:30.801565+00:00"
+          }
+        ],
+        "ao_vivo": {
+          "odd": 25.32,
+          "ts": "2026-11-29T23:04:30.801565+00:00",
+          "min": 1,
+          "ajustada": true,
+          "stake_topo": 0.0
+        },
+        "fim": {
+          "placar": "0-1",
+          "min": 2
+        }
+      },
+      "reject_reason": "Saiu gol (0-1 aos 2') antes da odd bater 16"
     }
   ]
 }
