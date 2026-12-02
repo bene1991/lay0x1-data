@@ -1,120 +1,8 @@
 {
   "date": "2026-12-02",
   "generated_at": "2026-12-02T09:22:30.798729",
-  "count": 8,
+  "count": 7,
   "entries": [
-    {
-      "fixture_id": 1642656,
-      "strategy": "lay_0x1_zebra_v2",
-      "league": "Gamma Ethniki - Group 9",
-      "league_id": 693,
-      "league_country": "Greece",
-      "league_logo": "https://media.api-sports.io/football/leagues/693.png",
-      "date": "2026-12-02",
-      "time": "10:00",
-      "venue": null,
-      "home_team": "Ilisiakos",
-      "home_team_id": 6304,
-      "home_team_logo": "https://media.api-sports.io/football/teams/6304.png",
-      "away_team": "Asteras Magoula",
-      "away_team_id": 13915,
-      "away_team_logo": "https://media.api-sports.io/football/teams/13915.png",
-      "favorite_side": "home",
-      "force_margin": 0.0,
-      "force_favorite": 0.0,
-      "force_underdog": 0.0,
-      "favorite": "Ilisiakos",
-      "underdog": "Asteras Magoula",
-      "odds": {
-        "home_win": 2.062,
-        "draw": 3.0399999999999996,
-        "away_win": 3.3816666666666664,
-        "score_1x0": 6.0,
-        "score_0x1": 8.25,
-        "over25": 2.2875,
-        "btts_yes": 1.96,
-        "prob_1x0": 16.7,
-        "prob_0x1": 12.1,
-        "short_score_risk": 28.8,
-        "favorite_odd": 2.062,
-        "best_goleada_odd": 17.0
-      },
-      "home_stats": {
-        "rank": null,
-        "goals_avg": 1.2,
-        "goals_conceded_avg": 0.4,
-        "over25_pct": 10.0,
-        "over15_pct": 60.0,
-        "goals_scored_home_avg": 1.75,
-        "goals_scored_away_avg": 0.8333333333333334,
-        "goals_conceded_home_avg": 0.0,
-        "goals_conceded_away_avg": 0.6666666666666666,
-        "scored_in_home_pct": 100.0,
-        "scored_in_away_pct": 50.0,
-        "conceded_in_home_pct": 0.0,
-        "conceded_in_away_pct": 50.0,
-        "over15_home_pct": 75.0,
-        "over15_away_pct": 50.0,
-        "btts_pct": 10.0,
-        "draw_pct": 10.0,
-        "form": "LWDWL",
-        "offensive_strength": 0.92,
-        "defensive_fragility": 0.31,
-        "avg_shots_on_goal": 0.0,
-        "avg_possession": 0.0,
-        "avg_corners": 0.0,
-        "pressure_index": 0.0,
-        "win_pct": 70.0
-      },
-      "away_stats": {
-        "rank": null,
-        "goals_avg": 0.6666666666666666,
-        "goals_conceded_avg": 0.4444444444444444,
-        "over25_pct": 11.11111111111111,
-        "over15_pct": 22.22222222222222,
-        "goals_scored_home_avg": 0.5,
-        "goals_scored_away_avg": 0.8,
-        "goals_conceded_home_avg": 0.75,
-        "goals_conceded_away_avg": 0.2,
-        "scored_in_home_pct": 50.0,
-        "scored_in_away_pct": 60.0,
-        "conceded_in_home_pct": 50.0,
-        "conceded_in_away_pct": 20.0,
-        "over15_home_pct": 25.0,
-        "over15_away_pct": 20.0,
-        "btts_pct": 11.11111111111111,
-        "draw_pct": 22.22222222222222,
-        "form": "LLWDW",
-        "offensive_strength": 0.51,
-        "defensive_fragility": 0.34,
-        "avg_shots_on_goal": 0.0,
-        "avg_possession": 0.0,
-        "avg_corners": 0.0,
-        "pressure_index": 0.0,
-        "win_pct": 44.44444444444444
-      },
-      "score": 45.5,
-      "score_class": "FRACA",
-      "market": "LAY 0x1",
-      "justification": "[v2 odd 1.40-2.40, score≥40] Ilisiakos ataque 1.2, sofridos 0.4 — Asteras Magoula ataque 0.7",
-      "risk_note": "Lembre-se: Ganhamos se o favorito marcar ou se o jogo empatar/zebra não fizer 0x1. Variante A/B: faixa de odd e score abertos pra mais volume.",
-      "passed_filters": true,
-      "filter_rejections": [],
-      "stage": "pre_filter",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
-      "resistance_index": 0.0,
-      "recommended_odd": 7.89,
-      "league_avg_goals": 0.0,
-      "league_edge_pct": 0.0,
-      "fair_odd": 7.17,
-      "prob_lose_pct": 13.95,
-      "fair_note": "xG 0.77/0.39 | P(avg 1x0/0x1) | mercado score_0x1 → 10.5% | blend 55/45",
-      "poly": {
-        "erro": "sem mercado de placar exato"
-      }
-    },
     {
       "fixture_id": 1560051,
       "strategy": "lay_0x1_zebra_v2",
@@ -212,7 +100,7 @@
       "risk_note": "Lembre-se: Ganhamos se o favorito marcar ou se o jogo empatar/zebra não fizer 0x1. Variante A/B: faixa de odd e score abertos pra mais volume.",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "anulado",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -236,9 +124,193 @@
           "ajustada": false,
           "ts": "2026-12-02T12:22:33.943688+00:00"
         },
-        "vigia": "acompanhando",
-        "erro": null
-      }
+        "vigia": "gol",
+        "erro": null,
+        "linha": [
+          {
+            "min": 1,
+            "odd": 24.1,
+            "ts": "2026-12-02T17:02:10.976043+00:00"
+          },
+          {
+            "min": 2,
+            "odd": 24.39,
+            "ts": "2026-12-02T17:02:45.340738+00:00"
+          },
+          {
+            "min": 3,
+            "odd": 31.25,
+            "ts": "2026-12-02T17:03:54.547339+00:00"
+          },
+          {
+            "min": 4,
+            "odd": 6.01,
+            "ts": "2026-12-02T17:05:02.764761+00:00"
+          },
+          {
+            "min": 5,
+            "odd": 5.15,
+            "ts": "2026-12-02T17:06:11.034500+00:00"
+          },
+          {
+            "min": 6,
+            "odd": 31.75,
+            "ts": "2026-12-02T17:06:45.212629+00:00"
+          },
+          {
+            "min": 7,
+            "odd": 31.75,
+            "ts": "2026-12-02T17:07:53.731599+00:00"
+          },
+          {
+            "min": 8,
+            "odd": 2.79,
+            "ts": "2026-12-02T17:09:02.063255+00:00"
+          },
+          {
+            "min": 9,
+            "odd": 27.03,
+            "ts": "2026-12-02T17:10:10.987802+00:00"
+          },
+          {
+            "min": 10,
+            "odd": 27.97,
+            "ts": "2026-12-02T17:11:19.546958+00:00"
+          },
+          {
+            "min": 11,
+            "odd": 27.97,
+            "ts": "2026-12-02T17:11:53.810176+00:00"
+          },
+          {
+            "min": 12,
+            "odd": 25.0,
+            "ts": "2026-12-02T17:12:59.594368+00:00"
+          },
+          {
+            "min": 13,
+            "odd": 27.4,
+            "ts": "2026-12-02T17:14:05.386757+00:00"
+          },
+          {
+            "min": 14,
+            "odd": 23.53,
+            "ts": "2026-12-02T17:15:13.635106+00:00"
+          },
+          {
+            "min": 15,
+            "odd": 28.78,
+            "ts": "2026-12-02T17:15:47.919389+00:00"
+          },
+          {
+            "min": 16,
+            "odd": 28.37,
+            "ts": "2026-12-02T17:16:56.421095+00:00"
+          },
+          {
+            "min": 17,
+            "odd": 26.32,
+            "ts": "2026-12-02T17:18:05.044214+00:00"
+          },
+          {
+            "min": 18,
+            "odd": 26.49,
+            "ts": "2026-12-02T17:19:13.914025+00:00"
+          },
+          {
+            "min": 19,
+            "odd": 22.35,
+            "ts": "2026-12-02T17:19:48.350385+00:00"
+          },
+          {
+            "min": 20,
+            "odd": 16.81,
+            "ts": "2026-12-02T17:20:56.502614+00:00"
+          },
+          {
+            "min": 21,
+            "odd": 20.41,
+            "ts": "2026-12-02T17:22:05.200886+00:00"
+          },
+          {
+            "min": 22,
+            "odd": 20.41,
+            "ts": "2026-12-02T17:23:13.745255+00:00"
+          },
+          {
+            "min": 23,
+            "odd": 18.18,
+            "ts": "2026-12-02T17:23:47.978922+00:00"
+          },
+          {
+            "min": 24,
+            "odd": 26.85,
+            "ts": "2026-12-02T17:24:56.335940+00:00"
+          },
+          {
+            "min": 25,
+            "odd": 21.39,
+            "ts": "2026-12-02T17:26:04.663980+00:00"
+          },
+          {
+            "min": 26,
+            "odd": 27.97,
+            "ts": "2026-12-02T17:27:12.864627+00:00"
+          },
+          {
+            "min": 27,
+            "odd": 28.37,
+            "ts": "2026-12-02T17:27:46.899447+00:00"
+          },
+          {
+            "min": 28,
+            "odd": 28.57,
+            "ts": "2026-12-02T17:28:56.278702+00:00"
+          },
+          {
+            "min": 29,
+            "odd": 25.0,
+            "ts": "2026-12-02T17:30:02.914930+00:00"
+          },
+          {
+            "min": 30,
+            "odd": 28.57,
+            "ts": "2026-12-02T17:31:11.214231+00:00"
+          },
+          {
+            "min": 31,
+            "odd": 23.81,
+            "ts": "2026-12-02T17:32:16.910523+00:00"
+          },
+          {
+            "min": 32,
+            "odd": 25.81,
+            "ts": "2026-12-02T17:32:50.989100+00:00"
+          },
+          {
+            "min": 33,
+            "odd": 23.39,
+            "ts": "2026-12-02T17:33:59.242418+00:00"
+          },
+          {
+            "min": 34,
+            "odd": 20.3,
+            "ts": "2026-12-02T17:35:08.090215+00:00"
+          }
+        ],
+        "ao_vivo": {
+          "odd": 20.3,
+          "ts": "2026-12-02T17:35:08.090215+00:00",
+          "min": 34,
+          "ajustada": true,
+          "stake_topo": 0.0
+        },
+        "fim": {
+          "placar": "1-0",
+          "min": 35
+        }
+      },
+      "reject_reason": "Saiu gol (1-0 aos 35') antes da odd bater 16"
     },
     {
       "fixture_id": 1648357,
@@ -337,7 +409,7 @@
       "risk_note": "Lembre-se: Ganhamos se o favorito marcar ou se o jogo empatar/zebra não fizer 1x0. Variante A/B: faixa de odd e score abertos pra mais volume.",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "operation",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -361,9 +433,45 @@
           "ajustada": false,
           "ts": "2026-12-02T12:22:33.943332+00:00"
         },
-        "vigia": "acompanhando",
-        "erro": null
-      }
+        "vigia": "bateu",
+        "erro": null,
+        "linha": [
+          {
+            "min": 1,
+            "odd": 16.46,
+            "ts": "2026-12-02T17:01:01.105795+00:00"
+          },
+          {
+            "min": 2,
+            "odd": 17.17,
+            "ts": "2026-12-02T17:02:10.215059+00:00"
+          },
+          {
+            "min": 3,
+            "odd": 15.38,
+            "ts": "2026-12-02T17:02:45.641149+00:00"
+          }
+        ],
+        "ao_vivo": {
+          "odd": 15.38,
+          "ts": "2026-12-02T17:02:45.641149+00:00",
+          "min": 3,
+          "ajustada": true,
+          "stake_topo": 54.33
+        },
+        "bateu": {
+          "odd": 15.38,
+          "ts": "2026-12-02T17:02:45.641149+00:00",
+          "min": 3,
+          "ajustada": true,
+          "stake_topo": 54.33
+        }
+      },
+      "manual_odd": 15.38,
+      "lay_stake": 69.54,
+      "lay_profit_green": 66.41,
+      "lay_loss_red": -1000.0,
+      "ev_pct": -31.65
     },
     {
       "fixture_id": 1651666,
@@ -486,8 +594,29 @@
           "ajustada": true,
           "ts": "2026-12-02T12:22:36.656630+00:00"
         },
-        "vigia": "acompanhando",
-        "erro": null
+        "vigia": "bateu",
+        "erro": null,
+        "linha": [
+          {
+            "min": 1,
+            "odd": 14.29,
+            "ts": "2026-12-02T19:01:53.517868+00:00"
+          }
+        ],
+        "ao_vivo": {
+          "odd": 14.29,
+          "ts": "2026-12-02T19:01:53.517868+00:00",
+          "min": 1,
+          "ajustada": false,
+          "stake_topo": 49.98
+        },
+        "bateu": {
+          "odd": 14.29,
+          "ts": "2026-12-02T19:01:53.517868+00:00",
+          "min": 1,
+          "ajustada": false,
+          "stake_topo": 49.98
+        }
       }
     },
     {
@@ -611,8 +740,34 @@
           "ajustada": true,
           "ts": "2026-12-02T12:22:36.729638+00:00"
         },
-        "vigia": "acompanhando",
-        "erro": null
+        "vigia": "bateu",
+        "erro": null,
+        "linha": [
+          {
+            "min": 1,
+            "odd": 16.67,
+            "ts": "2026-12-02T19:01:53.516619+00:00"
+          },
+          {
+            "min": 2,
+            "odd": 12.9,
+            "ts": "2026-12-02T19:02:27.924125+00:00"
+          }
+        ],
+        "ao_vivo": {
+          "odd": 12.9,
+          "ts": "2026-12-02T19:02:27.924125+00:00",
+          "min": 2,
+          "ajustada": true,
+          "stake_topo": 35.9
+        },
+        "bateu": {
+          "odd": 12.9,
+          "ts": "2026-12-02T19:02:27.924125+00:00",
+          "min": 2,
+          "ajustada": true,
+          "stake_topo": 35.9
+        }
       }
     },
     {
