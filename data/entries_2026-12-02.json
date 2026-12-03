@@ -410,9 +410,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "1x2",
+      "pnl": 66.41,
       "resistance_index": 0.0,
       "recommended_odd": 12.85,
       "league_avg_goals": 0.0,
@@ -571,9 +571,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "0x4",
+      "pnl": 71.86,
       "resistance_index": 0.0,
       "recommended_odd": 11.35,
       "league_avg_goals": 0.0,
@@ -722,9 +722,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "0x0",
+      "pnl": 80.25,
       "resistance_index": 0.0,
       "recommended_odd": 11.79,
       "league_avg_goals": 0.0,
@@ -877,7 +877,7 @@
       "risk_note": "Lembre-se: Ganhamos se o favorito marcar ou se o jogo empatar/zebra não fizer 0x1. Variante A/B: faixa de odd e score abertos pra mais volume.",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "anulado",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -901,9 +901,138 @@
           "ajustada": false,
           "ts": "2026-12-02T12:22:33.942684+00:00"
         },
-        "vigia": "acompanhando",
-        "erro": null
-      }
+        "vigia": "gol",
+        "erro": null,
+        "linha": [
+          {
+            "min": 1,
+            "odd": 18.18,
+            "ts": "2026-12-03T00:34:52.521252+00:00"
+          },
+          {
+            "min": 2,
+            "odd": 20.0,
+            "ts": "2026-12-03T00:36:01.961406+00:00"
+          },
+          {
+            "min": 3,
+            "odd": 19.05,
+            "ts": "2026-12-03T00:37:11.402010+00:00"
+          },
+          {
+            "min": 4,
+            "odd": 20.0,
+            "ts": "2026-12-03T00:37:46.045758+00:00"
+          },
+          {
+            "min": 5,
+            "odd": 21.05,
+            "ts": "2026-12-03T00:38:54.750178+00:00"
+          },
+          {
+            "min": 6,
+            "odd": 20.0,
+            "ts": "2026-12-03T00:40:05.658972+00:00"
+          },
+          {
+            "min": 7,
+            "odd": 25.0,
+            "ts": "2026-12-03T00:40:40.192019+00:00"
+          },
+          {
+            "min": 8,
+            "odd": 22.22,
+            "ts": "2026-12-03T00:42:23.455093+00:00"
+          },
+          {
+            "min": 9,
+            "odd": 22.22,
+            "ts": "2026-12-03T00:42:58.554403+00:00"
+          },
+          {
+            "min": 10,
+            "odd": 22.22,
+            "ts": "2026-12-03T00:44:08.785191+00:00"
+          },
+          {
+            "min": 11,
+            "odd": 31.75,
+            "ts": "2026-12-03T00:45:17.670698+00:00"
+          },
+          {
+            "min": 12,
+            "odd": 32.0,
+            "ts": "2026-12-03T00:45:51.809838+00:00"
+          },
+          {
+            "min": 13,
+            "odd": 33.9,
+            "ts": "2026-12-03T00:47:00.445153+00:00"
+          },
+          {
+            "min": 14,
+            "odd": 33.06,
+            "ts": "2026-12-03T00:48:08.917630+00:00"
+          },
+          {
+            "min": 15,
+            "odd": 31.75,
+            "ts": "2026-12-03T00:48:43.427741+00:00"
+          },
+          {
+            "min": 16,
+            "odd": 24.69,
+            "ts": "2026-12-03T00:50:23.437980+00:00"
+          },
+          {
+            "min": 17,
+            "odd": 20.0,
+            "ts": "2026-12-03T00:50:54.826890+00:00"
+          },
+          {
+            "min": 18,
+            "odd": 16.67,
+            "ts": "2026-12-03T00:52:04.173755+00:00"
+          },
+          {
+            "min": 19,
+            "odd": 17.17,
+            "ts": "2026-12-03T00:53:10.066391+00:00"
+          },
+          {
+            "min": 20,
+            "odd": 22.73,
+            "ts": "2026-12-03T00:53:43.685527+00:00"
+          },
+          {
+            "min": 21,
+            "odd": 18.02,
+            "ts": "2026-12-03T00:54:49.619103+00:00"
+          },
+          {
+            "min": 22,
+            "odd": 17.32,
+            "ts": "2026-12-03T00:55:57.932935+00:00"
+          },
+          {
+            "min": 23,
+            "odd": 30.53,
+            "ts": "2026-12-03T00:57:06.412605+00:00"
+          }
+        ],
+        "ao_vivo": {
+          "odd": 30.53,
+          "ts": "2026-12-03T00:57:06.412605+00:00",
+          "min": 23,
+          "ajustada": true,
+          "stake_topo": 0.0
+        },
+        "fim": {
+          "placar": "0-1",
+          "min": 24
+        }
+      },
+      "reject_reason": "Saiu gol (0-1 aos 24') antes da odd bater 16"
     },
     {
       "fixture_id": 1492488,
@@ -1002,7 +1131,7 @@
       "risk_note": "Lembre-se: Ganhamos se o favorito marcar ou se o jogo empatar/zebra não fizer 0x1. Variante A/B: faixa de odd e score abertos pra mais volume.",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "anulado",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -1026,9 +1155,38 @@
           "ajustada": false,
           "ts": "2026-12-02T12:22:36.655748+00:00"
         },
-        "vigia": "acompanhando",
-        "erro": null
-      }
+        "vigia": "gol",
+        "erro": null,
+        "linha": [
+          {
+            "min": 2,
+            "odd": 29.85,
+            "ts": "2026-12-03T00:36:01.641115+00:00"
+          },
+          {
+            "min": 3,
+            "odd": 26.67,
+            "ts": "2026-12-03T00:37:11.378011+00:00"
+          },
+          {
+            "min": 4,
+            "odd": 29.85,
+            "ts": "2026-12-03T00:37:45.788049+00:00"
+          }
+        ],
+        "ao_vivo": {
+          "odd": 29.85,
+          "ts": "2026-12-03T00:37:45.788049+00:00",
+          "min": 4,
+          "ajustada": true,
+          "stake_topo": 0.0
+        },
+        "fim": {
+          "placar": "1-0",
+          "min": 5
+        }
+      },
+      "reject_reason": "Saiu gol (1-0 aos 5') antes da odd bater 16"
     },
     {
       "fixture_id": 1492485,
@@ -1127,7 +1285,7 @@
       "risk_note": "Lembre-se: Ganhamos se o favorito marcar ou se o jogo empatar/zebra não fizer 0x1. Variante A/B: faixa de odd e score abertos pra mais volume.",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "operation",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -1153,7 +1311,12 @@
         },
         "vigia": null,
         "erro": null
-      }
+      },
+      "manual_odd": 15.15,
+      "lay_stake": 70.67,
+      "lay_profit_green": 67.49,
+      "lay_loss_red": -1000.0,
+      "ev_pct": -24.23
     }
   ]
 }
