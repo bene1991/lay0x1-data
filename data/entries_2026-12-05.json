@@ -411,7 +411,7 @@
       "risk_note": "Lembre-se: Ganhamos se o favorito marcar ou se o jogo empatar/zebra não fizer 0x1. Variante A/B: faixa de odd e score abertos pra mais volume.",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "anulado",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -435,9 +435,28 @@
           "ajustada": false,
           "ts": "2026-12-05T02:57:29.927819+00:00"
         },
-        "vigia": "acompanhando",
-        "erro": null
-      }
+        "vigia": "gol",
+        "erro": null,
+        "linha": [
+          {
+            "min": 1,
+            "odd": 23.81,
+            "ts": "2026-12-05T13:01:24.252356+00:00"
+          }
+        ],
+        "ao_vivo": {
+          "odd": 23.81,
+          "ts": "2026-12-05T13:01:24.252356+00:00",
+          "min": 1,
+          "ajustada": true,
+          "stake_topo": 0.0
+        },
+        "fim": {
+          "placar": "0-1",
+          "min": 2
+        }
+      },
+      "reject_reason": "Saiu gol (0-1 aos 2') antes da odd bater 16"
     },
     {
       "fixture_id": 1560091,
@@ -536,7 +555,7 @@
       "risk_note": "Lembre-se: Ganhamos se o favorito marcar ou se o jogo empatar/zebra não fizer 0x1. Variante A/B: faixa de odd e score abertos pra mais volume.",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "operation",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -560,9 +579,50 @@
           "ajustada": false,
           "ts": "2026-12-05T02:57:30.545684+00:00"
         },
-        "vigia": "acompanhando",
-        "erro": null
-      }
+        "vigia": "bateu",
+        "erro": null,
+        "linha": [
+          {
+            "min": 2,
+            "odd": 17.54,
+            "ts": "2026-12-05T14:02:48.137974+00:00"
+          },
+          {
+            "min": 3,
+            "odd": 17.54,
+            "ts": "2026-12-05T14:03:22.325046+00:00"
+          },
+          {
+            "min": 4,
+            "odd": 17.7,
+            "ts": "2026-12-05T14:04:30.755582+00:00"
+          },
+          {
+            "min": 5,
+            "odd": 14.29,
+            "ts": "2026-12-05T14:05:04.949868+00:00"
+          }
+        ],
+        "ao_vivo": {
+          "odd": 14.29,
+          "ts": "2026-12-05T14:05:04.949868+00:00",
+          "min": 5,
+          "ajustada": true,
+          "stake_topo": 0.48
+        },
+        "bateu": {
+          "odd": 14.29,
+          "ts": "2026-12-05T14:05:04.949868+00:00",
+          "min": 5,
+          "ajustada": true,
+          "stake_topo": 0.48
+        }
+      },
+      "manual_odd": 14.29,
+      "lay_stake": 75.24,
+      "lay_profit_green": 71.86,
+      "lay_loss_red": -1000.0,
+      "ev_pct": 6.69
     },
     {
       "fixture_id": 1601634,
