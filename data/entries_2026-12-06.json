@@ -632,7 +632,7 @@
       "risk_note": "Lembre-se: Ganhamos se o favorito marcar ou se o jogo empatar/zebra não fizer 0x1. Variante A/B: faixa de odd e score abertos pra mais volume.",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "operation",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -689,7 +689,12 @@
           "ajustada": true,
           "stake_topo": 131.16
         }
-      }
+      },
+      "manual_odd": 7.84,
+      "lay_stake": 146.2,
+      "lay_profit_green": 139.62,
+      "lay_loss_red": -1000.0,
+      "ev_pct": 40.18
     },
     {
       "fixture_id": 1565323,
