@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "generated_at": "2026-12-06T01:32:25.520480",
-  "count": 11,
+  "count": 10,
   "entries": [
     {
       "fixture_id": 1560089,
@@ -301,7 +301,7 @@
       "risk_note": "Lembre-se: Ganhamos se o favorito marcar ou se o jogo empatar/zebra não fizer 0x1. Variante A/B: faixa de odd e score abertos pra mais volume.",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "operation",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -316,17 +316,6 @@
         "slug": "tur-gen-eyu-2026-12-06",
         "token": "94901193455284258707779022590849224492028205609960115724751797477486677575688",
         "mercado_pm": "Exact Score: Gençlerbirliği SK 0 - 1 Eyüpspor?",
-        "leitura": {
-          "odd": 22.22,
-          "bid": 0.045,
-          "ask": 0.051,
-          "back": 19.61,
-          "stake_topo": 18.77,
-          "ajustada": false,
-          "ts": "2026-12-06T04:32:28.276655+00:00"
-        },
-        "vigia": "acompanhando",
-        "erro": null,
         "linha": [
           {
             "min": 1,
@@ -427,128 +416,124 @@
             "min": 20,
             "odd": 25.81,
             "ts": "2026-12-06T13:19:31.932947+00:00"
+          },
+          {
+            "min": 21,
+            "odd": 25.81,
+            "ts": "2026-12-06T13:20:06.296703+00:00"
+          },
+          {
+            "min": 22,
+            "odd": 25.97,
+            "ts": "2026-12-06T13:21:48.528272+00:00"
+          },
+          {
+            "min": 23,
+            "odd": 25.97,
+            "ts": "2026-12-06T13:22:22.606040+00:00"
+          },
+          {
+            "min": 24,
+            "odd": 25.0,
+            "ts": "2026-12-06T13:23:30.796196+00:00"
+          },
+          {
+            "min": 25,
+            "odd": 24.39,
+            "ts": "2026-12-06T13:24:39.437074+00:00"
+          },
+          {
+            "min": 26,
+            "odd": 25.16,
+            "ts": "2026-12-06T13:25:13.516291+00:00"
+          },
+          {
+            "min": 27,
+            "odd": 25.16,
+            "ts": "2026-12-06T13:26:55.746125+00:00"
+          },
+          {
+            "min": 28,
+            "odd": 25.97,
+            "ts": "2026-12-06T13:27:29.823636+00:00"
+          },
+          {
+            "min": 29,
+            "odd": 25.16,
+            "ts": "2026-12-06T13:28:38.064668+00:00"
+          },
+          {
+            "min": 30,
+            "odd": 23.81,
+            "ts": "2026-12-06T13:29:46.130858+00:00"
+          },
+          {
+            "min": 31,
+            "odd": 23.81,
+            "ts": "2026-12-06T13:30:20.207955+00:00"
+          },
+          {
+            "min": 32,
+            "odd": 24.69,
+            "ts": "2026-12-06T13:31:28.446955+00:00"
+          },
+          {
+            "min": 33,
+            "odd": 21.74,
+            "ts": "2026-12-06T13:32:36.509652+00:00"
+          },
+          {
+            "min": 34,
+            "odd": 21.39,
+            "ts": "2026-12-06T13:33:10.591860+00:00"
+          },
+          {
+            "min": 35,
+            "odd": 20.0,
+            "ts": "2026-12-06T13:34:53.040564+00:00"
+          },
+          {
+            "min": 36,
+            "odd": 4.85,
+            "ts": "2026-12-06T13:35:27.256777+00:00"
+          },
+          {
+            "min": 37,
+            "odd": 15.62,
+            "ts": "2026-12-06T13:36:35.575944+00:00"
           }
         ],
-        "ao_vivo": {
+        "leitura": {
           "odd": 25.81,
-          "ts": "2026-12-06T13:19:31.932947+00:00",
-          "min": 20,
+          "bid": 0.021,
+          "ask": 0.056,
+          "back": 17.86,
+          "stake_topo": 0.21,
           "ajustada": true,
-          "stake_topo": 0.0
+          "ts": "2026-12-06T13:20:06.299637+00:00"
+        },
+        "vigia": "bateu",
+        "erro": null,
+        "ao_vivo": {
+          "odd": 15.62,
+          "ts": "2026-12-06T13:36:35.575944+00:00",
+          "min": 37,
+          "ajustada": true,
+          "stake_topo": 0.32
+        },
+        "bateu": {
+          "odd": 15.62,
+          "ts": "2026-12-06T13:36:35.575944+00:00",
+          "min": 37,
+          "ajustada": true,
+          "stake_topo": 0.32
         }
-      }
-    },
-    {
-      "fixture_id": 1642409,
-      "strategy": "lay_0x1_zebra_v2",
-      "league": "Gamma Ethniki - Group 7",
-      "league_id": 582,
-      "league_country": "Greece",
-      "league_logo": "https://media.api-sports.io/football/leagues/582.png",
-      "date": "2026-12-06",
-      "time": "10:00",
-      "venue": null,
-      "home_team": "Iraklis Xylokastro",
-      "home_team_id": 15482,
-      "home_team_logo": "https://media.api-sports.io/football/teams/15482.png",
-      "away_team": "Panthyreatikos",
-      "away_team_id": 28459,
-      "away_team_logo": "https://media.api-sports.io/football/teams/28459.png",
-      "favorite_side": "home",
-      "force_margin": 0.0,
-      "force_favorite": 0.0,
-      "force_underdog": 0.0,
-      "favorite": "Iraklis Xylokastro",
-      "underdog": "Panthyreatikos",
-      "odds": {
-        "home_win": 1.4833333333333334,
-        "draw": 3.8833333333333333,
-        "away_win": 5.696666666666666,
-        "score_1x0": 7.0,
-        "score_0x1": 17.0,
-        "over25": 1.7700000000000002,
-        "btts_yes": 1.94,
-        "prob_1x0": 14.3,
-        "prob_0x1": 5.9,
-        "short_score_risk": 20.2,
-        "favorite_odd": 1.4833333333333334,
-        "best_goleada_odd": 9.5
       },
-      "home_stats": {
-        "rank": null,
-        "goals_avg": 1.5,
-        "goals_conceded_avg": 1.2,
-        "over25_pct": 50.0,
-        "over15_pct": 70.0,
-        "goals_scored_home_avg": 1.8333333333333333,
-        "goals_scored_away_avg": 1.0,
-        "goals_conceded_home_avg": 0.6666666666666666,
-        "goals_conceded_away_avg": 2.0,
-        "scored_in_home_pct": 66.66666666666666,
-        "scored_in_away_pct": 75.0,
-        "conceded_in_home_pct": 50.0,
-        "conceded_in_away_pct": 100.0,
-        "over15_home_pct": 66.66666666666666,
-        "over15_away_pct": 75.0,
-        "btts_pct": 60.0,
-        "draw_pct": 30.0,
-        "form": "WLDLD",
-        "offensive_strength": 1.15,
-        "defensive_fragility": 0.92,
-        "avg_shots_on_goal": 0.0,
-        "avg_possession": 0.0,
-        "avg_corners": 0.0,
-        "pressure_index": 0.0,
-        "win_pct": 40.0
-      },
-      "away_stats": {
-        "rank": null,
-        "goals_avg": 0.7,
-        "goals_conceded_avg": 1.9,
-        "over25_pct": 70.0,
-        "over15_pct": 80.0,
-        "goals_scored_home_avg": 0.75,
-        "goals_scored_away_avg": 0.6666666666666666,
-        "goals_conceded_home_avg": 1.0,
-        "goals_conceded_away_avg": 2.5,
-        "scored_in_home_pct": 50.0,
-        "scored_in_away_pct": 66.66666666666666,
-        "conceded_in_home_pct": 75.0,
-        "conceded_in_away_pct": 100.0,
-        "over15_home_pct": 50.0,
-        "over15_away_pct": 100.0,
-        "btts_pct": 60.0,
-        "draw_pct": 20.0,
-        "form": "DLLLL",
-        "offensive_strength": 0.54,
-        "defensive_fragility": 1.46,
-        "avg_shots_on_goal": 0.0,
-        "avg_possession": 0.0,
-        "avg_corners": 0.0,
-        "pressure_index": 0.0,
-        "win_pct": 10.0
-      },
-      "score": 62.6,
-      "score_class": "REGULAR",
-      "market": "LAY 0x1",
-      "justification": "[v2 odd 1.40-2.40, score≥40] Iraklis Xylokastro ataque 1.5, sofridos 1.2 — Panthyreatikos ataque 0.7",
-      "risk_note": "Lembre-se: Ganhamos se o favorito marcar ou se o jogo empatar/zebra não fizer 0x1. Variante A/B: faixa de odd e score abertos pra mais volume.",
-      "passed_filters": true,
-      "filter_rejections": [],
-      "stage": "pre_filter",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
-      "resistance_index": 0.0,
-      "recommended_odd": 17.82,
-      "league_avg_goals": 0.0,
-      "league_edge_pct": 0.0,
-      "fair_odd": 16.2,
-      "prob_lose_pct": 6.17,
-      "fair_note": "xG 2.04/0.77 | calibrado c/ O2.5 | P(avg 1x0/0x1) | mercado score_0x1 → 5.1% | blend 55/45",
-      "poly": {
-        "erro": "jogo não encontrado na Polymarket"
-      }
+      "manual_odd": 15.62,
+      "lay_stake": 68.4,
+      "lay_profit_green": 65.32,
+      "lay_loss_red": -1000.0,
+      "ev_pct": -4.5
     },
     {
       "fixture_id": 1601633,
@@ -671,8 +656,39 @@
           "ajustada": false,
           "ts": "2026-12-06T04:32:28.211965+00:00"
         },
-        "vigia": "acompanhando",
-        "erro": null
+        "vigia": "bateu",
+        "erro": null,
+        "linha": [
+          {
+            "min": 1,
+            "odd": 7.55,
+            "ts": "2026-12-06T14:04:27.875092+00:00"
+          },
+          {
+            "min": 2,
+            "odd": 7.84,
+            "ts": "2026-12-06T14:05:35.428786+00:00"
+          },
+          {
+            "min": 3,
+            "odd": 7.84,
+            "ts": "2026-12-06T14:06:09.591784+00:00"
+          }
+        ],
+        "ao_vivo": {
+          "odd": 7.84,
+          "ts": "2026-12-06T14:06:09.591784+00:00",
+          "min": 3,
+          "ajustada": true,
+          "stake_topo": 131.16
+        },
+        "bateu": {
+          "odd": 7.84,
+          "ts": "2026-12-06T14:06:09.591784+00:00",
+          "min": 3,
+          "ajustada": true,
+          "stake_topo": 131.16
+        }
       }
     },
     {
@@ -796,8 +812,29 @@
           "ajustada": false,
           "ts": "2026-12-06T04:32:28.209338+00:00"
         },
-        "vigia": "acompanhando",
-        "erro": null
+        "vigia": "bateu",
+        "erro": null,
+        "linha": [
+          {
+            "min": 1,
+            "odd": 13.33,
+            "ts": "2026-12-06T15:01:24.794651+00:00"
+          }
+        ],
+        "ao_vivo": {
+          "odd": 13.33,
+          "ts": "2026-12-06T15:01:24.794651+00:00",
+          "min": 1,
+          "ajustada": true,
+          "stake_topo": 0.0
+        },
+        "bateu": {
+          "odd": 13.33,
+          "ts": "2026-12-06T15:01:24.794651+00:00",
+          "min": 1,
+          "ajustada": true,
+          "stake_topo": 0.0
+        }
       }
     },
     {
