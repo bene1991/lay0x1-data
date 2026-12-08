@@ -333,7 +333,7 @@
       "risk_note": "",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "operation",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -355,7 +355,11 @@
         },
         "vigia": null,
         "erro": null
-      }
+      },
+      "manual_odd": 6.67,
+      "lay_stake": 176.37,
+      "lay_profit_green": 168.43,
+      "lay_loss_red": -1000.0
     },
     {
       "fixture_id": 1570010,
