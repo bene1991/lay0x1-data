@@ -65,7 +65,7 @@
       "risk_note": "",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "anulado",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -85,9 +85,38 @@
           "ajustada": false,
           "ts": "2026-12-08T11:45:49.829687+00:00"
         },
-        "vigia": "acompanhando",
-        "erro": null
-      }
+        "vigia": "gol",
+        "erro": null,
+        "linha": [
+          {
+            "min": 1,
+            "odd": 20.0,
+            "ts": "2026-12-09T19:03:04.780327+00:00"
+          },
+          {
+            "min": 2,
+            "odd": 19.05,
+            "ts": "2026-12-09T19:03:38.643173+00:00"
+          },
+          {
+            "min": 3,
+            "odd": 33.33,
+            "ts": "2026-12-09T19:05:21.099976+00:00"
+          }
+        ],
+        "ao_vivo": {
+          "odd": 33.33,
+          "ts": "2026-12-09T19:05:21.099976+00:00",
+          "min": 3,
+          "ajustada": true,
+          "stake_topo": 0.0
+        },
+        "fim": {
+          "placar": "1-0",
+          "min": 4
+        }
+      },
+      "reject_reason": "Saiu gol (1-0 aos 4') antes da odd bater 16"
     },
     {
       "fixture_id": 1601650,
@@ -245,7 +274,7 @@
       "risk_note": "",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "anulado",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -265,9 +294,53 @@
           "ajustada": true,
           "ts": "2026-12-08T11:46:58.675611+00:00"
         },
-        "vigia": "acompanhando",
-        "erro": null
-      }
+        "vigia": "gol",
+        "erro": null,
+        "linha": [
+          {
+            "min": 1,
+            "odd": 25.97,
+            "ts": "2026-12-09T20:02:39.925742+00:00"
+          },
+          {
+            "min": 2,
+            "odd": 25.97,
+            "ts": "2026-12-09T20:03:13.884840+00:00"
+          },
+          {
+            "min": 3,
+            "odd": 37.04,
+            "ts": "2026-12-09T20:04:55.848269+00:00"
+          },
+          {
+            "min": 4,
+            "odd": 39.22,
+            "ts": "2026-12-09T20:05:29.665350+00:00"
+          },
+          {
+            "min": 5,
+            "odd": 39.22,
+            "ts": "2026-12-09T20:06:37.579929+00:00"
+          },
+          {
+            "min": 6,
+            "odd": 39.22,
+            "ts": "2026-12-09T20:07:45.838343+00:00"
+          }
+        ],
+        "ao_vivo": {
+          "odd": 39.22,
+          "ts": "2026-12-09T20:07:45.838343+00:00",
+          "min": 6,
+          "ajustada": true,
+          "stake_topo": 0.0
+        },
+        "fim": {
+          "placar": "1-0",
+          "min": 7
+        }
+      },
+      "reject_reason": "Saiu gol (1-0 aos 7') antes da odd bater 16"
     },
     {
       "fixture_id": 1570006,
@@ -701,7 +774,7 @@
       "risk_note": "",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "rejected_by_odd",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -710,7 +783,9 @@
       "fair_note": "",
       "poly": {
         "erro": "jogo não encontrado na Polymarket"
-      }
+      },
+      "manual_odd": 50.0,
+      "reject_reason": "Odd Lay muito alta para lay_0x1_zebra_v2 (50.0 > 20.0)"
     },
     {
       "fixture_id": 1601650,
