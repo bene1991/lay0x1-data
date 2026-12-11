@@ -506,7 +506,7 @@
       "risk_note": "",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "operation",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -528,7 +528,11 @@
         },
         "vigia": null,
         "erro": null
-      }
+      },
+      "manual_odd": 3.23,
+      "lay_stake": 448.43,
+      "lay_profit_green": 428.25,
+      "lay_loss_red": -1000.0
     },
     {
       "fixture_id": 1550236,
