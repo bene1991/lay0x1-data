@@ -1044,9 +1044,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "2x1",
+      "pnl": 253.99,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -1136,7 +1136,7 @@
       "risk_note": "",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "operation",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -1158,7 +1158,11 @@
         },
         "vigia": null,
         "erro": null
-      }
+      },
+      "manual_odd": 1.92,
+      "lay_stake": 1000.0,
+      "lay_profit_green": 878.6,
+      "lay_loss_red": -1000.0
     },
     {
       "fixture_id": 1551923,
