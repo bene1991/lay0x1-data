@@ -2421,7 +2421,7 @@
       "risk_note": "",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "operation",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -2443,7 +2443,11 @@
         },
         "vigia": null,
         "erro": null
-      }
+      },
+      "manual_odd": 3.12,
+      "lay_stake": 471.7,
+      "lay_profit_green": 450.47,
+      "lay_loss_red": -1000.0
     },
     {
       "fixture_id": 1548577,
@@ -2620,7 +2624,21 @@
           "ts": "2026-12-12T13:21:50.597183+00:00"
         },
         "vigia": "acompanhando",
-        "erro": null
+        "erro": null,
+        "linha": [
+          {
+            "min": 3,
+            "odd": 20.0,
+            "ts": "2026-12-12T15:03:50.726301+00:00"
+          }
+        ],
+        "ao_vivo": {
+          "odd": 20.0,
+          "ts": "2026-12-12T15:03:50.726301+00:00",
+          "min": 3,
+          "ajustada": false,
+          "stake_topo": 1.0
+        }
       }
     },
     {
@@ -5069,7 +5087,7 @@
       "risk_note": "",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "anulado",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -5089,9 +5107,14 @@
           "ajustada": false,
           "ts": "2026-12-12T13:56:20.904224+00:00"
         },
-        "vigia": "acompanhando",
-        "erro": null
-      }
+        "vigia": "gol",
+        "erro": null,
+        "fim": {
+          "placar": "0-1",
+          "min": 4
+        }
+      },
+      "reject_reason": "Saiu gol (0-1 aos 4') antes da odd bater 16"
     },
     {
       "fixture_id": 1564456,
@@ -6158,7 +6181,7 @@
       "risk_note": "",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "anulado",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -6178,9 +6201,14 @@
           "ajustada": false,
           "ts": "2026-12-12T13:59:28.313280+00:00"
         },
-        "vigia": "acompanhando",
-        "erro": null
-      }
+        "vigia": "gol",
+        "erro": null,
+        "fim": {
+          "placar": "0-1",
+          "min": 4
+        }
+      },
+      "reject_reason": "Saiu gol (0-1 aos 4') antes da odd bater 16"
     },
     {
       "fixture_id": 1565327,
