@@ -2685,7 +2685,7 @@
       "risk_note": "",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "operation",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -2721,7 +2721,11 @@
           "ajustada": false,
           "stake_topo": 1.0
         }
-      }
+      },
+      "manual_odd": 15.38,
+      "lay_stake": 69.54,
+      "lay_profit_green": 66.41,
+      "lay_loss_red": -1000.0
     },
     {
       "fixture_id": 1563331,
