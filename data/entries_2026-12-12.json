@@ -2142,7 +2142,7 @@
       "risk_note": "",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "rejected_by_odd",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -2151,7 +2151,9 @@
       "fair_note": "",
       "poly": {
         "erro": "sem preço agora na Polymarket"
-      }
+      },
+      "manual_odd": 50.0,
+      "reject_reason": "Odd Lay muito alta para lay_0x1_zebra_v2 (50.0 > 20.0)"
     },
     {
       "fixture_id": 1559222,
