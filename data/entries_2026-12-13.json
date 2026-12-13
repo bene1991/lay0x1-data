@@ -496,7 +496,7 @@
       "risk_note": "",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "anulado",
+      "stage": "operation",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -523,7 +523,10 @@
           "min": 33
         }
       },
-      "reject_reason": "Saiu gol (1-0 aos 33') antes da odd bater 16"
+      "manual_odd": 16.67,
+      "lay_stake": 63.82,
+      "lay_profit_green": 60.94,
+      "lay_loss_red": -1000.0
     },
     {
       "fixture_id": 1565332,
