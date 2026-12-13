@@ -66,7 +66,7 @@
       "risk_note": "",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "anulado",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -86,9 +86,14 @@
           "ajustada": false,
           "ts": "2026-12-12T13:10:37.697175+00:00"
         },
-        "vigia": "acompanhando",
-        "erro": null
-      }
+        "vigia": "gol",
+        "erro": null,
+        "fim": {
+          "placar": "1-0",
+          "min": 6
+        }
+      },
+      "reject_reason": "Saiu gol (1-0 aos 6') antes da odd bater 16"
     },
     {
       "fixture_id": 1565331,
@@ -361,8 +366,34 @@
           "ajustada": false,
           "ts": "2026-12-12T13:10:59.361199+00:00"
         },
-        "vigia": "acompanhando",
-        "erro": null
+        "vigia": "bateu",
+        "erro": null,
+        "linha": [
+          {
+            "min": 19,
+            "odd": 16.39,
+            "ts": "2026-12-12T20:20:01.747034+00:00"
+          },
+          {
+            "min": 20,
+            "odd": 15.87,
+            "ts": "2026-12-12T20:20:33.313804+00:00"
+          }
+        ],
+        "ao_vivo": {
+          "odd": 15.87,
+          "ts": "2026-12-12T20:20:33.313804+00:00",
+          "min": 20,
+          "ajustada": false,
+          "stake_topo": 80.45
+        },
+        "bateu": {
+          "odd": 15.87,
+          "ts": "2026-12-12T20:20:33.313804+00:00",
+          "min": 20,
+          "ajustada": false,
+          "stake_topo": 80.45
+        }
       }
     },
     {
@@ -1701,8 +1732,64 @@
           "ajustada": false,
           "ts": "2026-12-12T13:15:41.287944+00:00"
         },
-        "vigia": "acompanhando",
-        "erro": null
+        "vigia": "bateu",
+        "erro": null,
+        "linha": [
+          {
+            "min": 2,
+            "odd": 29.41,
+            "ts": "2026-12-12T17:02:28.042321+00:00"
+          },
+          {
+            "min": 7,
+            "odd": 24.39,
+            "ts": "2026-12-12T17:07:30.962165+00:00"
+          },
+          {
+            "min": 15,
+            "odd": 20.83,
+            "ts": "2026-12-12T17:15:20.430359+00:00"
+          },
+          {
+            "min": 16,
+            "odd": 20.0,
+            "ts": "2026-12-12T17:16:28.080206+00:00"
+          },
+          {
+            "min": 17,
+            "odd": 20.0,
+            "ts": "2026-12-12T17:16:59.856808+00:00"
+          },
+          {
+            "min": 19,
+            "odd": 18.18,
+            "ts": "2026-12-12T17:19:13.349046+00:00"
+          },
+          {
+            "min": 21,
+            "odd": 16.13,
+            "ts": "2026-12-12T17:21:30.086888+00:00"
+          },
+          {
+            "min": 24,
+            "odd": 14.71,
+            "ts": "2026-12-12T17:24:17.156109+00:00"
+          }
+        ],
+        "ao_vivo": {
+          "odd": 14.71,
+          "ts": "2026-12-12T17:24:17.156109+00:00",
+          "min": 24,
+          "ajustada": false,
+          "stake_topo": 80.51
+        },
+        "bateu": {
+          "odd": 14.71,
+          "ts": "2026-12-12T17:24:17.156109+00:00",
+          "min": 24,
+          "ajustada": false,
+          "stake_topo": 80.51
+        }
       }
     },
     {
@@ -2221,9 +2308,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "1x2",
+      "pnl": 195.7,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -2314,9 +2401,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "1x2",
+      "pnl": 611.2,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -2407,9 +2494,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "2x0",
+      "pnl": 71.86,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -2500,9 +2587,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "red",
+      "final_score": "2x0",
+      "pnl": -1000.0,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -2593,9 +2680,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "red",
+      "final_score": "2x0",
+      "pnl": -1000.0,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -2686,9 +2773,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "3x0",
+      "pnl": 66.41,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -2793,9 +2880,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "3x0",
+      "pnl": 269.01,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -2886,9 +2973,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "3x0",
+      "pnl": 849.95,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -2998,8 +3085,54 @@
           "ajustada": false,
           "ts": "2026-12-12T13:33:23.647731+00:00"
         },
-        "vigia": "acompanhando",
-        "erro": null
+        "vigia": "bateu",
+        "erro": null,
+        "linha": [
+          {
+            "min": 1,
+            "odd": 16.67,
+            "ts": "2026-12-12T19:45:01.103932+00:00"
+          },
+          {
+            "min": 2,
+            "odd": 16.67,
+            "ts": "2026-12-12T19:46:04.262398+00:00"
+          },
+          {
+            "min": 3,
+            "odd": 16.67,
+            "ts": "2026-12-12T19:47:12.112189+00:00"
+          },
+          {
+            "min": 4,
+            "odd": 16.67,
+            "ts": "2026-12-12T19:47:43.585715+00:00"
+          },
+          {
+            "min": 5,
+            "odd": 16.67,
+            "ts": "2026-12-12T19:49:25.064373+00:00"
+          },
+          {
+            "min": 7,
+            "odd": 14.29,
+            "ts": "2026-12-12T19:51:06.811276+00:00"
+          }
+        ],
+        "ao_vivo": {
+          "odd": 14.29,
+          "ts": "2026-12-12T19:51:06.811276+00:00",
+          "min": 7,
+          "ajustada": false,
+          "stake_topo": 72.66
+        },
+        "bateu": {
+          "odd": 14.29,
+          "ts": "2026-12-12T19:51:06.811276+00:00",
+          "min": 7,
+          "ajustada": false,
+          "stake_topo": 72.66
+        }
       }
     },
     {
@@ -3254,9 +3387,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "red",
+      "final_score": "0x2",
+      "pnl": -1000.0,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -3347,9 +3480,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "red",
+      "final_score": "0x2",
+      "pnl": -1000.0,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -3439,7 +3572,7 @@
       "risk_note": "",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "operation",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -3459,23 +3592,54 @@
           "ajustada": false,
           "ts": "2026-12-12T13:34:13.155058+00:00"
         },
-        "vigia": "acompanhando",
+        "vigia": "bateu",
         "erro": "sem preço agora na Polymarket",
         "linha": [
           {
             "min": 12,
             "odd": 29.41,
             "ts": "2026-12-12T15:11:54.830387+00:00"
+          },
+          {
+            "min": 24,
+            "odd": 20.83,
+            "ts": "2026-12-12T15:23:48.913175+00:00"
+          },
+          {
+            "min": 29,
+            "odd": 19.23,
+            "ts": "2026-12-12T15:28:56.585962+00:00"
+          },
+          {
+            "min": 35,
+            "odd": 18.52,
+            "ts": "2026-12-12T15:34:44.695333+00:00"
+          },
+          {
+            "min": 45,
+            "odd": 13.51,
+            "ts": "2026-12-12T15:50:01.585970+00:00"
           }
         ],
         "ao_vivo": {
-          "odd": 29.41,
-          "ts": "2026-12-12T15:11:54.830387+00:00",
-          "min": 12,
+          "odd": 13.51,
+          "ts": "2026-12-12T15:50:01.585970+00:00",
+          "min": 45,
           "ajustada": false,
-          "stake_topo": 54.98
+          "stake_topo": 137.41
+        },
+        "bateu": {
+          "odd": 13.51,
+          "ts": "2026-12-12T15:50:01.585970+00:00",
+          "min": 45,
+          "ajustada": false,
+          "stake_topo": 137.41
         }
-      }
+      },
+      "manual_odd": 20.0,
+      "lay_stake": 52.63,
+      "lay_profit_green": 50.26,
+      "lay_loss_red": -1000.0
     },
     {
       "fixture_id": 1563334,
@@ -3543,9 +3707,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "1x1",
+      "pnl": 142.75,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -3636,9 +3800,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "red",
+      "final_score": "1x1",
+      "pnl": -1000.0,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -3729,9 +3893,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "red",
+      "final_score": "4x1",
+      "pnl": -1000.0,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -3822,9 +3986,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "red",
+      "final_score": "4x1",
+      "pnl": -1000.0,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -4177,9 +4341,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "0x0",
+      "pnl": 71.86,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -4270,9 +4434,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "0x0",
+      "pnl": 513.44,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -4363,9 +4527,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "red",
+      "final_score": "0x0",
+      "pnl": -1000.0,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -4532,9 +4696,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "2x1",
+      "pnl": 118.05,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -4625,9 +4789,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "2x1",
+      "pnl": 410.65,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -4812,9 +4976,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "1x0",
+      "pnl": 155.54,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -4905,9 +5069,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "1x0",
+      "pnl": 515.7,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -4998,9 +5162,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "2x3",
+      "pnl": 94.46,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -5091,9 +5255,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "2x3",
+      "pnl": 371.6,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -5184,9 +5348,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "2x3",
+      "pnl": 1270.15,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -5371,9 +5535,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "red",
+      "final_score": "1x3",
+      "pnl": -1000.0,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -5464,9 +5628,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "red",
+      "final_score": "1x3",
+      "pnl": -1000.0,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -5633,9 +5797,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "3x1",
+      "pnl": 181.9,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -5726,9 +5890,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "3x1",
+      "pnl": 582.55,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -5942,9 +6106,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "4x2",
+      "pnl": 195.7,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -6035,9 +6199,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "4x2",
+      "pnl": 563.45,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -6147,8 +6311,29 @@
           "ajustada": false,
           "ts": "2026-12-12T13:58:45.470350+00:00"
         },
-        "vigia": "acompanhando",
-        "erro": null
+        "vigia": "bateu",
+        "erro": null,
+        "linha": [
+          {
+            "min": 45,
+            "odd": 11.36,
+            "ts": "2026-12-12T16:01:26.891812+00:00"
+          }
+        ],
+        "ao_vivo": {
+          "odd": 11.36,
+          "ts": "2026-12-12T16:01:26.891812+00:00",
+          "min": 45,
+          "ajustada": false,
+          "stake_topo": 53.68
+        },
+        "bateu": {
+          "odd": 11.36,
+          "ts": "2026-12-12T16:01:26.891812+00:00",
+          "min": 45,
+          "ajustada": false,
+          "stake_topo": 53.68
+        }
       }
     },
     {
@@ -6217,9 +6402,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "1x0",
+      "pnl": 195.7,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -6310,9 +6495,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "1x0",
+      "pnl": 639.85,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -6403,9 +6588,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "2x2",
+      "pnl": 66.41,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -6499,7 +6684,7 @@
       "risk_note": "",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "anulado",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -6519,7 +6704,7 @@
           "ajustada": false,
           "ts": "2026-12-12T15:03:20.806531+00:00"
         },
-        "vigia": "acompanhando",
+        "vigia": "gol",
         "erro": null,
         "linha": [
           {
@@ -6539,8 +6724,13 @@
           "min": 12,
           "ajustada": false,
           "stake_topo": 43.91
+        },
+        "fim": {
+          "placar": "0-1",
+          "min": 29
         }
-      }
+      },
+      "reject_reason": "Saiu gol (0-1 aos 29') antes da odd bater 16"
     },
     {
       "fixture_id": 1565327,
@@ -6608,9 +6798,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "2x1",
+      "pnl": 224.18,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -6701,9 +6891,9 @@
       "passed_filters": true,
       "filter_rejections": [],
       "stage": "operation",
-      "status": "pending",
-      "final_score": "",
-      "pnl": 0.0,
+      "status": "green",
+      "final_score": "2x1",
+      "pnl": 783.1,
       "fair_odd": 0.0,
       "prob_lose_pct": 0.0,
       "fair_note": "",
@@ -7072,7 +7262,7 @@
       "risk_note": "",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "anulado",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -7092,9 +7282,14 @@
           "ajustada": false,
           "ts": "2026-12-12T15:17:27.256076+00:00"
         },
-        "vigia": "acompanhando",
-        "erro": null
-      }
+        "vigia": "gol",
+        "erro": null,
+        "fim": {
+          "placar": "0-1",
+          "min": 6
+        }
+      },
+      "reject_reason": "Saiu gol (0-1 aos 6') antes da odd bater 16"
     },
     {
       "fixture_id": 1601654,
@@ -7347,7 +7542,7 @@
       "risk_note": "",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "anulado",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -7367,9 +7562,88 @@
           "ajustada": false,
           "ts": "2026-12-12T15:18:01.043081+00:00"
         },
-        "vigia": "acompanhando",
-        "erro": null
-      }
+        "vigia": "gol",
+        "erro": null,
+        "linha": [
+          {
+            "min": 1,
+            "odd": 34.48,
+            "ts": "2026-12-12T17:32:36.565784+00:00"
+          },
+          {
+            "min": 4,
+            "odd": 28.57,
+            "ts": "2026-12-12T17:35:21.398147+00:00"
+          },
+          {
+            "min": 5,
+            "odd": 24.39,
+            "ts": "2026-12-12T17:36:26.654032+00:00"
+          },
+          {
+            "min": 7,
+            "odd": 25.64,
+            "ts": "2026-12-12T17:38:07.908082+00:00"
+          },
+          {
+            "min": 8,
+            "odd": 22.73,
+            "ts": "2026-12-12T17:39:15.632258+00:00"
+          },
+          {
+            "min": 10,
+            "odd": 21.28,
+            "ts": "2026-12-12T17:41:29.571158+00:00"
+          },
+          {
+            "min": 12,
+            "odd": 19.23,
+            "ts": "2026-12-12T17:43:40.518638+00:00"
+          },
+          {
+            "min": 13,
+            "odd": 18.52,
+            "ts": "2026-12-12T17:44:11.977083+00:00"
+          },
+          {
+            "min": 14,
+            "odd": 18.52,
+            "ts": "2026-12-12T17:45:14.891521+00:00"
+          },
+          {
+            "min": 15,
+            "odd": 24.39,
+            "ts": "2026-12-12T17:46:20.121520+00:00"
+          },
+          {
+            "min": 16,
+            "odd": 17.24,
+            "ts": "2026-12-12T17:47:25.999786+00:00"
+          },
+          {
+            "min": 17,
+            "odd": 17.24,
+            "ts": "2026-12-12T17:48:28.948749+00:00"
+          },
+          {
+            "min": 18,
+            "odd": 16.39,
+            "ts": "2026-12-12T17:49:31.793594+00:00"
+          }
+        ],
+        "ao_vivo": {
+          "odd": 16.39,
+          "ts": "2026-12-12T17:49:31.793594+00:00",
+          "min": 18,
+          "ajustada": false,
+          "stake_topo": 281.15
+        },
+        "fim": {
+          "placar": "0-1",
+          "min": 21
+        }
+      },
+      "reject_reason": "Saiu gol (0-1 aos 21') antes da odd bater 16"
     },
     {
       "fixture_id": 1557515,
@@ -8073,8 +8347,59 @@
           "ajustada": false,
           "ts": "2026-12-12T15:19:33.851629+00:00"
         },
-        "vigia": "acompanhando",
-        "erro": null
+        "vigia": "bateu",
+        "erro": null,
+        "linha": [
+          {
+            "min": 1,
+            "odd": 20.0,
+            "ts": "2026-12-12T19:18:49.703336+00:00"
+          },
+          {
+            "min": 2,
+            "odd": 20.0,
+            "ts": "2026-12-12T19:19:21.174969+00:00"
+          },
+          {
+            "min": 4,
+            "odd": 16.67,
+            "ts": "2026-12-12T19:21:34.126947+00:00"
+          },
+          {
+            "min": 6,
+            "odd": 16.67,
+            "ts": "2026-12-12T19:23:13.218903+00:00"
+          },
+          {
+            "min": 7,
+            "odd": 16.67,
+            "ts": "2026-12-12T19:24:49.968663+00:00"
+          },
+          {
+            "min": 9,
+            "odd": 16.67,
+            "ts": "2026-12-12T19:26:27.004832+00:00"
+          },
+          {
+            "min": 10,
+            "odd": 14.29,
+            "ts": "2026-12-12T19:27:30.365977+00:00"
+          }
+        ],
+        "ao_vivo": {
+          "odd": 14.29,
+          "ts": "2026-12-12T19:27:30.365977+00:00",
+          "min": 10,
+          "ajustada": false,
+          "stake_topo": 57.89
+        },
+        "bateu": {
+          "odd": 14.29,
+          "ts": "2026-12-12T19:27:30.365977+00:00",
+          "min": 10,
+          "ajustada": false,
+          "stake_topo": 57.89
+        }
       }
     },
     {
@@ -8421,7 +8746,7 @@
       "risk_note": "",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "anulado",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -8441,9 +8766,14 @@
           "ajustada": false,
           "ts": "2026-12-12T15:20:17.735232+00:00"
         },
-        "vigia": "acompanhando",
-        "erro": null
-      }
+        "vigia": "gol",
+        "erro": null,
+        "fim": {
+          "placar": "1-0",
+          "min": 3
+        }
+      },
+      "reject_reason": "Saiu gol (1-0 aos 3') antes da odd bater 16"
     },
     {
       "fixture_id": 1552848,
@@ -8530,8 +8860,84 @@
           "ajustada": false,
           "ts": "2026-12-12T15:20:39.266261+00:00"
         },
-        "vigia": "acompanhando",
-        "erro": null
+        "vigia": "bateu",
+        "erro": null,
+        "linha": [
+          {
+            "min": 1,
+            "odd": 20.0,
+            "ts": "2026-12-12T19:46:40.638208+00:00"
+          },
+          {
+            "min": 2,
+            "odd": 20.0,
+            "ts": "2026-12-12T19:47:12.115147+00:00"
+          },
+          {
+            "min": 3,
+            "odd": 20.0,
+            "ts": "2026-12-12T19:48:20.051738+00:00"
+          },
+          {
+            "min": 5,
+            "odd": 20.0,
+            "ts": "2026-12-12T19:49:58.859129+00:00"
+          },
+          {
+            "min": 7,
+            "odd": 20.0,
+            "ts": "2026-12-12T19:52:14.599530+00:00"
+          },
+          {
+            "min": 8,
+            "odd": 20.0,
+            "ts": "2026-12-12T19:53:51.404185+00:00"
+          },
+          {
+            "min": 9,
+            "odd": 20.0,
+            "ts": "2026-12-12T19:54:23.049091+00:00"
+          },
+          {
+            "min": 10,
+            "odd": 16.67,
+            "ts": "2026-12-12T19:55:25.988479+00:00"
+          },
+          {
+            "min": 11,
+            "odd": 20.0,
+            "ts": "2026-12-12T19:56:29.280100+00:00"
+          },
+          {
+            "min": 13,
+            "odd": 16.67,
+            "ts": "2026-12-12T19:58:08.306085+00:00"
+          },
+          {
+            "min": 15,
+            "odd": 16.67,
+            "ts": "2026-12-12T19:59:50.018774+00:00"
+          },
+          {
+            "min": 16,
+            "odd": 14.29,
+            "ts": "2026-12-12T20:00:55.102980+00:00"
+          }
+        ],
+        "ao_vivo": {
+          "odd": 14.29,
+          "ts": "2026-12-12T20:00:55.102980+00:00",
+          "min": 16,
+          "ajustada": false,
+          "stake_topo": 62.19
+        },
+        "bateu": {
+          "odd": 14.29,
+          "ts": "2026-12-12T20:00:55.102980+00:00",
+          "min": 16,
+          "ajustada": false,
+          "stake_topo": 62.19
+        }
       }
     },
     {
