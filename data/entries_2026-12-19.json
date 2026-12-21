@@ -635,7 +635,7 @@
       "risk_note": "",
       "passed_filters": true,
       "filter_rejections": [],
-      "stage": "pre_filter",
+      "stage": "operation",
       "status": "pending",
       "final_score": "",
       "pnl": 0.0,
@@ -644,7 +644,11 @@
       "fair_note": "",
       "poly": {
         "erro": "jogo não encontrado na Polymarket"
-      }
+      },
+      "manual_odd": 20.0,
+      "lay_stake": 52.63,
+      "lay_profit_green": 50.26,
+      "lay_loss_red": -1000.0
     },
     {
       "fixture_id": 1563921,
